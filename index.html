@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Classic Snake</h1>
+        <div class="stats">
+          <div>Score: <span id="score">0</span></div>
+          <div class="status" id="status">Playing</div>
+        </div>
+      </header>
+
+      <canvas id="game" width="420" height="420" aria-label="Snake game board"></canvas>
+
+      <div class="controls">
+        <div>
+          <button id="pause">Pause / Resume (Space)</button>
+          <button id="restart">Restart</button>
+        </div>
+
+        <div class="control-pad" aria-label="Touch controls">
+          <button class="up" data-dir="up">▲</button>
+          <button class="left" data-dir="left">◀</button>
+          <button class="right" data-dir="right">▶</button>
+          <button class="down" data-dir="down">▼</button>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
